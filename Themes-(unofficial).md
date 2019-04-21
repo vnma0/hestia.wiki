@@ -3,6 +3,8 @@ Hestia itself, at the time of writing ([`d2fbecf90745c0cf483dc21a8235658d5f2e535
 - Same as above for `WA`, `RTE`, `TLE` or `Pending`.
 - Verdicts that doesn't belong to any category above is unsupported. 
 
+In [#135](https://github.com/vnma0/hestia/pull/135), theming is also available for scores in `TableCell`s. The `className`s are like `Submissions`, but prefixed with `score_` instead of `submission_`, like `score_AC`, `score_WA`, etc.
+
 The clock on the navigation bar also allows the same thing. It is implemented as a disabled `Button`, and thus it has several pre-configured CSS rules.
 
 The class name of the clock changes like this :
